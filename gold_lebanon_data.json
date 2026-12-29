@@ -1624,32 +1624,37 @@
       "date": "2026-12-28",
       "spot_usd_per_ounce": 3597.3,
       "usd_per_gram_24k": 115.66
+    },
+    {
+      "date": "2026-12-29",
+      "spot_usd_per_ounce": 3601.0,
+      "usd_per_gram_24k": 115.77
     }
   ],
-  "last_updated_utc": "2026-12-28T15:00:54+00:00",
+  "last_updated_utc": "2026-12-29T14:09:31+00:00",
   "source": "GC=F",
   "exchange_rate_usd_to_lbp": 89500,
-  "spot_usd_per_ounce": 3597.3,
+  "spot_usd_per_ounce": 3601.0,
   "prices_per_gram": {
     "24k": {
-      "usd_per_gram": 115.66,
-      "lbp_per_gram": 10351570
+      "usd_per_gram": 115.77,
+      "lbp_per_gram": 10361415
     },
     "21k": {
-      "usd_per_gram": 101.2,
-      "lbp_per_gram": 9057400
+      "usd_per_gram": 101.3,
+      "lbp_per_gram": 9066350
     },
     "18k": {
-      "usd_per_gram": 86.74,
-      "lbp_per_gram": 7763230
+      "usd_per_gram": 86.83,
+      "lbp_per_gram": 7771285
     }
   },
   "prediction": {
     "signal": "DOWN",
-    "confidence": 0.4,
+    "confidence": 0.43,
     "reason": "Short-term average below long-term and trend line falling.",
-    "sma_short": 3639.28,
-    "sma_long": 3675.83,
-    "slope_usd_per_day": -4.482
+    "sma_short": 3628.64,
+    "sma_long": 3668.18,
+    "slope_usd_per_day": -4.21
   }
 }
